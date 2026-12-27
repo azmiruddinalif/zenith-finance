@@ -11,7 +11,9 @@ build/
 */build/
 
 # Environment variables
+.env
 */.env
+.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -25,6 +27,7 @@ lerna-debug.log*
 *.log
 
 # Editor & OS files
+.vscode/
 .idea/
 .DS_Store
 Thumbs.db
@@ -35,7 +38,3 @@ Thumbs.db
 release/
 
 .vercel
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
